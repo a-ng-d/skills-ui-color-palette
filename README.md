@@ -1,3 +1,5 @@
+[![skills.sh](https://skills.sh/b/a-ng-d/skills-ui-color-palette)](https://skills.sh/a-ng-d/skills-ui-color-palette)
+
 # UI Color Palette — Skills
 
 Shared, addressable source of [Claude Code skills](https://code.claude.com/docs/en/skills) for the [UI Color Palette](https://ui-color-palette.com) toolkit — color palette generation, contrast auditing, semantic token systems, code export, and design-tool sync (Figma, Penpot, Sketch, Framer).
