@@ -78,7 +78,8 @@ The workflow runs in four phases — most projects only need a handful of these.
 | Skill | Description |
 | ----- | ----------- |
 | `ui-color-palette-scale-palette` | Build a full shade palette from source colors via `get_palette`, with visual preview |
-| `ui-color-palette-audit-palette` | Audit contrast against WCAG 2.1 and APCA, with a global contrast score |
+| `ui-color-palette-audit-palette` | Audit contrast against WCAG 2.2 and APCA, with a global contrast score |
+| `ui-color-palette-report-palette` | Render a shareable HTML readability report: every shade with hex, color-space value (OKLCH, LCH…), WCAG 2.2 and APCA scores, readability score, and a global synthesis. Needs `python3` |
 | `ui-color-palette-manage-palettes` | Browse, publish, share, update, and delete palettes on the UI Color Palette platform (OAuth-gated for write operations) |
 
 ### 2.5 · Color system
