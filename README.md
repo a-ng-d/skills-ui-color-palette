@@ -71,7 +71,7 @@ The workflow runs in four phases — most projects only need a handful of these.
 
 | Skill | Description |
 | ----- | ----------- |
-| `ui-color-palette-generate-source-colors` | Generate source colors from an image (k-means), a text prompt (AI), a base-color harmony, or extraction from a connected design tool |
+| `ui-color-palette-generate-source-colors` | Generate source colors from an image (k-means), a text prompt (Claude proposes the colors), a base-color harmony, or extraction from a connected design tool |
 
 ### 2 · Palette
 
